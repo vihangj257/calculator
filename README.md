@@ -1,4 +1,4 @@
-Calculator
+Updated Readme for React Calculator for POC
 ---
 <img src="Logotype primary.png" width="60%" height="60%" />
 
